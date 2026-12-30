@@ -12,7 +12,7 @@ status: active
 - [x] Decomp [[Data Flow]] traced
 - [x] Blocker issues filed ([[Open Issues]])
 - [ ] Remaining raw data ([[Data Needed]])
-- [ ] Curve visualization tooling (PSP vs GT5 comparison plots) in `tools/`
+- [x] Curve visualization tooling ([[Curve Tooling]] — PSP vs GT5 SVG overlays + numeric diffs)
 - [ ] Finalize [[API Proposal]] draft
 
 ## Phase 1 — Unblock
@@ -20,6 +20,8 @@ status: active
 Owner resolves [[Open Issues]] #8–#14 → re-assess [[GTTS API]] → finalize API design.
 
 ## Phase 2 — Tire model v1 (MX-5 @ Tsukuba)
+
+Design draft: [[Tire Model Design]]
 
 Goal: progressive breakaway, load sensitivity, refined limit behavior.
 

@@ -18,7 +18,7 @@ Tire compound rows: grip multiplier + slip→force curve data. Raw bytes; physic
 |---|---|
 | 0–1 | Grip ID; **byte 1 = grip multiplier** (gt4_ec `01 64` = 100 … f1 `14 c8` = 200) |
 | 3–10 | Common header `32 64 cc c8 c4 bf b7 5a` (all rows) |
-| 11+ | Curve points as bytes; separators `ff 00` at offsets 18, 32, 44, 56, 68, 80 |
+| 11+ | Curve points as bytes; single `ff` separator bytes at offsets 18, 32, 44, 56, 68, 80 — curve segments lie between them (the byte after a separator is data, often `00` or `c8`) |
 
 ## Curve encoding (hypothesis, matches decomp curve builder)
 
