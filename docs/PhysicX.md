@@ -39,6 +39,9 @@ A **GTTS script mod** for **GT Beyond** (Gran Turismo PSP PC port) that replaces
 - [[FRONTTIRE-REARTIRE]] — relational tire rows (7 typed references) #decoded
 - [[Data Needed]] — raw rows still required from local session #pending
 
+### Tools
+- [[Curve Tooling]] — PSP vs GT5 curve-byte comparator (SVG overlays + numeric diffs)
+
 ### Decomp reference
 - [[Data Flow]] — SpecDB → R3CarSpec → R3TyreSlot → runtime
 - [[GTTS API]] — current native mod API and its limits
@@ -50,6 +53,7 @@ A **GTTS script mod** for **GT Beyond** (Gran Turismo PSP PC port) that replaces
 ### Planning
 - [[Open Issues]] — blockers #8–#14 on GT-PSP-Decomp
 - [[API Proposal]] — DRAFT GTTS API extension (do not implement yet)
+- [[Tire Model Design]] — DRAFT Phase 2 feel targets mapped to curve levers
 - [[Roadmap]] — phases from prep to Workshop release
 
 ## Status
